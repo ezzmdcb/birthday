@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birthday Celebration 🎉</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    
+<canvas id="fireworks"></canvas>
+
+<div id="setup" class="hero">
+
+<h1>🎉 Birthday Generator 🎉</h1>
+
+<p class="subtitle">
+Enter your information and create your personalized birthday celebration page.
+</p>
+
+<div class="glass" style="padding:30px;max-width:500px;width:100%;">
+
+<input type="text" id="userName" placeholder="Enter Your Name">
+
+<input type="date" id="birthDate">
+
+
+<input
+type="text"
+id="senderName"
+placeholder="Sender Name ">
+
+<button class="btn" onclick="startBirthday()">
+Create My Birthday Page 🎂
+</button>
+
+</div>
+
+</div>
+
+<div id="mainContent" style="display:none;">
+
+<div class="hero">
+<h1 id="typing"></h1>
+
+<p class="subtitle" id="subtitleText"></p>
+
+<button class="btn"
+onclick="document.getElementById('stats').scrollIntoView({behavior:'smooth'})">
+Start Celebration 🎉
+</button>
+</div>
+
+<section>
+    <h2 class="title">❤️ A Message From ❤️</h2>
+
+    <div class="glass card"
+    style="max-width:600px;margin:auto;">
+
+        <div id="senderCard"
+        style="font-size:2rem;font-weight:800;">
+        </div>
+
+    </div>
+</section>
+
+
+
+
+<section id="stats">
+<h2 class="title">🎈 Your Birthday Stats</h2>
+
+<div class="cards">
+
+<div class="card glass">
+<div class="num" id="age">0</div>
+<p>Age</p>
+</div>
+
+<div class="card glass">
+<div class="num" id="days">0</div>
+<p>Days Lived</p>
+</div>
+
+<div class="card glass">
+<div class="num" id="hours">0</div>
+<p>Hours Lived</p>
+</div>
+
+<div class="card glass">
+<div class="num" id="months">0</div>
+<p>Months Lived</p>
+</div>
+
+</div>
+</section>
+
+
+
+<section>
+    <h2 class="title">♑ Your Zodiac Sign</h2>
+
+    <div class="glass card" style="max-width:500px;margin:auto;">
+        <div id="zodiac" style="font-size:2rem;font-weight:800;"></div>
+        <p id="zodiacText"></p>
+    </div>
+</section>
+
+
+
+
+<section>
+    <h2 class="title">🎂 Next Birthday Countdown</h2>
+
+    <div class="cards">
+        <div class="card glass">
+            <div class="num" id="countDays">0</div>
+            <p>Days</p>
+        </div>
+
+        <div class="card glass">
+            <div class="num" id="countHours">0</div>
+            <p>Hours</p>
+        </div>
+
+        <div class="card glass">
+            <div class="num" id="countMinutes">0</div>
+            <p>Minutes</p>
+        </div>
+
+        <div class="card glass">
+            <div class="num" id="countSeconds">0</div>
+            <p>Seconds</p>
+        </div>
+    </div>
+</section>
+
+
+
+
+<section>
+
+<h2 class="title">🌟 Journey Timeline</h2>
+
+<div class="timeline" id="timeline"></div>
+
+</section>
+
+<section>
+
+<h2 class="title">🎂 Make a Birthday Wish and Touch Each Candel </h2>
+
+<div class="cake-container">
+
+    <div class="candles">
+
+        <div class="candle" onclick="blow(this)">
+            <span class="flame"></span>
+        </div>
+
+        <div class="candle" onclick="blow(this)">
+            <span class="flame"></span>
+        </div>
+
+        <div class="candle" onclick="blow(this)">
+            <span class="flame"></span>
+        </div>
+
+        <div class="candle" onclick="blow(this)">
+            <span class="flame"></span>
+        </div>
+
+        <div class="candle" onclick="blow(this)">
+            <span class="flame"></span>
+        </div>
+
+    </div>
+
+    <div class="cake-body"></div>
+
+</div>
+
+<div id="wish"></div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div id="wish"></div>
+
+</section>
+
+<section>
+
+<h2 class="title">🎁 Birthday Wishes</h2>
+
+<div class="cards">
+
+<div class="card glass">💖 Happiness</div>
+<div class="card glass">🌟 Success</div>
+<div class="card glass">🚀 Big Dreams</div>
+<div class="card glass">🎉 Amazing Memories</div>
+
+</div>
+
+</section>
+
+<section>
+    <h2 class="title">💌 A Special Letter For You</h2>
+
+    <div class="glass" id="birthdayLetter"
+    style="
+    max-width:900px;
+    margin:auto;
+    padding:35px;
+    line-height:1.8;
+    font-size:1.1rem;
+    text-align:left;
+    ">
+    </div>
+</section>
+
+</div>
+
+
+<footer style="
+text-align:center;
+padding:50px;
+font-size:24px;
+font-weight:bold;
+color:white;">
+© 2026 | Created by Ezz Nofal To You
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
